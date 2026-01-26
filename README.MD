@@ -12,3 +12,4 @@ Full-stack social media application.
 - Profiles
 - Posts, likes, comments
 - Follow system
+- **New Direct Messages (DM)
