@@ -155,6 +155,16 @@ router.post("/:id/unfollow", auth, async (req, res) => {
 });
 
 
+// BURASI FOLLOWERS LİSTE ÇEKME
+router.get("/:id/followers", async(req,res)=>{
+  const user = await User.findById(req.params.id)
+  .populate("followers","username avatar");
+
+  res.json(user.followers);
+})
+
+
+
 
 
 

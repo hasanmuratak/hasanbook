@@ -61,6 +61,13 @@ app.use("/posts", postRoutes);
 const userRoutes = require("./routes/users");
 app.use("/users", userRoutes);
 
+app.use(express.json());
+// Chats
+app.use("/chats", require("./routes/chats"));
+
+// Messages
+app.use("/messages", require("./routes/messages"));
+
 /* =====================
    PROTECTED TEST
 ===================== */
